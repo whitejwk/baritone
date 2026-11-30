@@ -1009,6 +1009,11 @@ public final class BuilderProcess extends BaritoneProcessHelper implements IBuil
                 result.add(Blocks.AIR.defaultBlockState());
                 continue;
             }
+            Block itemBlock = ((BlockItem) stack.getItem()).getBlock();
+            if (itemBlock == Blocks.BAMBOO) {
+                result.add(Blocks.BAMBOO_SAPLING.defaultBlockState());
+                continue;
+            }
             // <toxic cloud>
             BlockState itemState = ((BlockItem) stack.getItem())
                 .getBlock()
